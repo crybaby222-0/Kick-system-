@@ -1,0 +1,17 @@
+{
+  "name": "kick-painel",
+  "version": "0.1.0",
+  "description": "Painel de usuários e administração do KiCk Bot",
+  "type": "module",
+  "private": true,
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-timeout=30000 \"test/*.test.js\"",
+    "create-bot": "node --disable-warning=ExperimentalWarning src/cli.js create-bot",
+    "list-bots": "node --disable-warning=ExperimentalWarning src/cli.js list-bots"
+  }
+}
